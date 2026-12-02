@@ -38,7 +38,7 @@ const heroSlides = [
 const proyectos = [
 
 	{ titulo: "EL RAMO", estado: "Circuito de festivales", imagen: "/img/el_ramo_sin_borde.webp", enlace: "/el-ramo/" },
-	{ titulo: "CARNE Y CAL", estado: "En rodaje", imagen: "/img/carneycal_portada_opt.webp", enlace: "/belmez-la-historia-de-carne-y-cal/" },
+	{ titulo: "CARNE Y CAL", estado: "En rodaje", imagen: "/img/belmez-cartel-oficial.webp", enlace: "/belmez-la-historia-de-carne-y-cal/" },
 	{ titulo: "RAÍCES ANCESTRALES", estado: "En desarrollo", imagen: "/img/raices_ancestrales_portada.webp", enlace: "/raices-ancestrales/" },
 	{ titulo: "ESTO NO ES HOLLYWOOD", estado: "En desarrollo", imagen: "/img/hollywood_portada.webp", enlace: null },
 	
@@ -46,6 +46,12 @@ const proyectos = [
 
 // 3. ÚLTIMAS NOTICIAS / PRENSA
 const prensa = [
+	{
+		medio: "Certamen de Cortos de Soria",
+		titular: "El Ramo gana el Premio del Jurado a la Sombra en Soria",
+		imagen: "/img/tarjeta_elramo.webp",
+		enlace: "https://www.certamendecortossoria.org/el-festival/palmares-2026.html#JuradoSombra"
+	},
 	{
 		medio: "Diari de Terrassa",
 		titular: "Karra Elejalde roda una pel·lícula de terror a Terrassa",
@@ -383,7 +389,7 @@ const prensa = [
 	
 	.btn {
 		display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; min-height: var(--button-min-height); border-radius: var(--button-radius); border: 1px solid transparent; font-family: var(--font-title); font-weight: 700; letter-spacing: 1px; cursor: pointer; white-space: nowrap; transition: filter 0.3s, transform 0.2s;
-		padding: var(--button-padding) !important; font-size: 0.8rem !important; background-color: var(--site-accent); color: var(--site-text);
+		padding: var(--button-padding) !important; font-size: 0.8rem !important; background-color: var(--site-text); color: var(--site-bg);
 		&:hover { filter: brightness(1.1); transform: translateY(-2px); }
 	}
 
@@ -456,7 +462,7 @@ const prensa = [
 	.project-title { font-family: var(--font-title); font-size: 0.95rem; font-weight: 700; color: var(--site-text); text-transform: uppercase; margin: 1rem 0 0.25rem; line-height: 1.2; }
 	.project-status { font-family: var(--font-body); font-size: 0.82rem; color: var(--site-text-muted); margin: 0; }
 	.catalog-cta-wrap { display: flex; justify-content: center; margin-top: 2.25rem; }
-	.catalog-cta { display: inline-flex; align-items: center; justify-content: center; min-height: var(--button-min-height); border: 1px solid var(--site-accent); border-radius: var(--button-radius); padding: var(--button-padding); color: var(--site-text); background: var(--site-accent); font-family: var(--font-title); font-size: 0.78rem; font-weight: 700; letter-spacing: 0.13em; transition: filter 0.25s ease, transform 0.25s ease; &:hover { filter: brightness(1.1); transform: translateY(-2px); } }
+	.catalog-cta { display: inline-flex; align-items: center; justify-content: center; min-height: var(--button-min-height); border: 1px solid var(--site-accent); border-radius: var(--button-radius); padding: var(--button-padding); color: var(--site-bg); background: var(--site-accent); font-family: var(--font-title); font-size: 0.78rem; font-weight: 700; letter-spacing: 0.13em; transition: filter 0.25s ease, transform 0.25s ease; &:hover { background: #80ACFF; transform: translateY(-2px); } }
 
 	@media (min-width: 768px) {
 		.projects-section { padding: 5.5rem 2rem; }

@@ -17,7 +17,7 @@ const {
 	description,
 	titlePosition = 'after',
 	noindex = false,
-	socialImage = '/img/maravilla_whatsapp.webp',
+	socialImage = '/img/maravilla-social-oficial.jpg',
 	socialImageAlt = 'Maravilla Films',
 	socialImageWidth = 1200,
 	socialImageHeight = 630,
@@ -36,8 +36,8 @@ const organizationData = {
 	name: siteName,
 	legalName: 'Cumbre Serena World Productions, S.L.',
 	url: 'https://maravillafilms.com/',
-	logo: 'https://maravillafilms.com/img/logo_maravilla_opt.webp',
-	image: 'https://maravillafilms.com/img/maravilla_whatsapp.webp',
+	logo: 'https://maravillafilms.com/img/maravilla-logo-oficial-vertical.webp',
+	image: 'https://maravillafilms.com/img/maravilla-social-oficial.jpg',
 	description: 'Productora cinematográfica independiente dedicada al desarrollo y producción de cortometrajes, documentales y proyectos audiovisuales.',
 	email: 'producciones@maravillafilms.com',
 	telephone: '+34 622 360 554',
@@ -80,7 +80,7 @@ const pageStructuredData = structuredData
 		<link rel="canonical" href={canonicalURL} />
 		<link rel="alternate" hreflang="es" href={canonicalURL} />
 		
-		<link rel="icon" type="image/png" href="/img/favicon-96.png" />
+		<link rel="icon" type="image/png" sizes="96x96" href="/img/favicon-maravilla-oficial.png" />
 		
 		<meta property="og:title" content={fullTitle} />
 		<meta property="og:description" content={description} />
@@ -107,7 +107,7 @@ const pageStructuredData = structuredData
 		
 		<link rel="preconnect" href="https://fonts.googleapis.com">
 		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-		<link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+		<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet" />
 	</head>
 	<body>
 		
@@ -117,7 +117,7 @@ const pageStructuredData = structuredData
 		<!-- MÓVIL: solo dejamos el tag <img> -->
 		<div class="mobile-header">
 			<a href="/" class="logo-link">
-				<img src="/img/logo_maravilla_large_opt.webp" alt="Logo Maravilla Films" class="header-logo-img" />
+				<img src="/img/maravilla-logo-oficial-horizontal.webp" alt="Logo Maravilla Films" class="header-logo-img"/>
 			</a>
 			<div class="mobile-actions">
 				<button aria-label="Menú" id="btn-menu">
@@ -130,7 +130,7 @@ const pageStructuredData = structuredData
 		<div class="desktop-header">
 			<div class="logo-wrapper">
 				<a href="/" class="logo-link-large">
-					<img src="/img/logo_maravilla_large_opt.webp" alt="Logo Maravilla Films" class="header-logo-img-large" />
+					<img src="/img/maravilla-logo-oficial-horizontal.webp" alt="Logo Maravilla Films" class="header-logo-img-large" />
 				</a>
 			</div>
 			
@@ -153,7 +153,7 @@ const pageStructuredData = structuredData
 		<div class="mobile-nav-overlay" id="mobile-menu">
 			<nav class="mobile-nav-drawer">
 				<div class="drawer-header">
-					<img src="/img/logo_maravilla_large_opt.webp" alt="Logo Maravilla Films" class="drawer-logo" />
+					<img src="/img/maravilla-logo-oficial-horizontal.webp" alt="Logo Maravilla Films" class="drawer-logo" />
 					<button id="btn-close-menu" aria-label="Cerrar Menú">
 						<svg viewBox="0 0 24 24" width="28" height="28" stroke="currentColor" stroke-width="2" fill="none"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
 					</button>
@@ -175,7 +175,7 @@ const pageStructuredData = structuredData
 		<footer class="site-footer">
 			<div class="footer-content">
 				
-				<img src="/img/logo_maravilla_opt.webp" alt="Logo Maravilla Films" class="footer-logo-img">
+				<img src="/img/maravilla-logo-oficial-vertical.webp" alt="Logo Maravilla Films" class="footer-logo-img">
 				
 				<div class="footer-social">
 					<a href="https://www.instagram.com/maravilla.films.producciones/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
@@ -205,6 +205,20 @@ const pageStructuredData = structuredData
 		</footer>
 
 		<script>
+			document.addEventListener('dragstart', (event) => {
+				const target = event.target;
+				if (target instanceof HTMLImageElement ||
+					(target instanceof HTMLAnchorElement && target.querySelector('img'))) {
+					event.preventDefault();
+				}
+			});
+
+			document.addEventListener('contextmenu', (event) => {
+				if (event.target instanceof HTMLImageElement) {
+					event.preventDefault();
+				}
+			});
+
 			document.addEventListener('DOMContentLoaded', () => {
 				const siteHeader = document.querySelector('.site-header');
 				const btnMenu = document.getElementById('btn-menu');
@@ -267,11 +281,11 @@ const pageStructuredData = structuredData
 	$color-surface:   #101114;
 	$color-surface-raised: #17181B;
 	$color-surface-deep: #0D0E10;
-	$color-bg-light:  #B0AEAF;
-	$color-text:      #F5F5F5;
-	$color-accent:    #0050FB;
-	$font-body:       'Playfair Display', 'Montserrat', 'Cinzel', serif;
-	$font-title:      'Barlow', 'Poppins', 'Inter', sans-serif;
+	$color-bg-light:  #A8AFBC;
+	$color-text:      #F4F6FA;
+	$color-accent:    #4D8DFF;
+	$font-body:       'Source Sans 3', sans-serif;
+	$font-title:      'Barlow Condensed', sans-serif;
 	$max-width-site:  1200px;
 
 	:root {
@@ -565,7 +579,7 @@ const pageStructuredData = structuredData
 	}
 	
 	.footer-logo-img { 
-		width: clamp(5rem, 10vw, 10rem);
+		width: clamp(9rem, 13vw, 12rem);
   		height: auto;
 		margin-bottom: 1rem;
 		opacity: 0.9; 
