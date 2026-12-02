@@ -304,6 +304,7 @@ const pageStructuredData = structuredData
 		--site-ink-soft: #333333;
 		--site-ink-muted: #555555;
 		--site-accent: #{$color-accent};
+		--site-accent-hover: #80ACFF;
 		--site-border-subtle: rgba(255, 255, 255, 0.08);
 		--site-border: rgba(255, 255, 255, 0.12);
 		--site-border-decorative: rgba(255, 255, 255, 0.22);
@@ -314,6 +315,28 @@ const pageStructuredData = structuredData
 		--button-padding: 0.75rem 1.5rem;
 		--font-body: #{$font-body};
 		--font-title: #{$font-title};
+	}
+
+	// Shared colors for Maravilla Films calls to action.
+	main :is(
+		.btn-teal, .catalog-cta, .project-cta, .btn-primary,
+		.btn-secondary, .btn-solid, .btn-trailer
+	) {
+		background-color: var(--site-accent) !important;
+		border-color: var(--site-accent) !important;
+		color: var(--site-bg) !important;
+
+		@media (hover: hover) {
+			&:hover:not(:disabled) {
+				background-color: var(--site-accent-hover) !important;
+				border-color: var(--site-accent-hover) !important;
+			}
+		}
+
+		&:focus-visible {
+			outline: 2px solid var(--site-accent-hover);
+			outline-offset: 3px;
+		}
 	}
 
 	/* ==========================================
